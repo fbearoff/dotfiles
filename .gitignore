@@ -3,3 +3,4 @@ radian/.config/radian/history
 lazygit/.config/lazygit/state.yml
 lftp/.local/share/lftp
 /nvim/.config/nvim/nvim-pack-lock.json
+/lazygit/.config/lazygit/state.yml.lock

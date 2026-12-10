@@ -69,7 +69,7 @@ vim.api.nvim_create_autocmd({ "FileType" }, {
 
 -- Terminal options
 vim.api.nvim_create_autocmd({ "TermOpen" }, {
-  pattern = "",
+  pattern = nil,
   callback = function()
     vim.api.nvim_command("startinsert")
     vim.opt_local.listchars = {}
