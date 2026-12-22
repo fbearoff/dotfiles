@@ -79,15 +79,6 @@ vim.api.nvim_create_autocmd("FileType", {
   end,
 })
 
--- Incremental Selection
-vim.keymap.set({ "x", "o" }, "aa", function()
-  vim.treesitter.select("parent")
-end, { desc = "Select parent treesitter node" })
-
-vim.keymap.set({ "x", "o" }, "ii", function()
-  vim.treesitter.select("child")
-end, { desc = "Select child treesitter node" })
-
 -- View Code Tree
 vim.keymap.set("n", "<leader>si", "<cmd>InspectTree<cr>", { desc = "Inspect Tree" })
 

@@ -4,6 +4,13 @@ local ai = require("mini.ai")
 
 ai.setup({
   silent = false,
+  -- don't overide default textobjects
+  mappings = {
+    around_next = "aN",
+    inside_next = "iN",
+    around_last = "aL",
+    inside_last = "iL",
+  },
   custom_textobjects = {
     f = ai.gen_spec.treesitter({ a = "@function.outer", i = "@function.inner" }), -- function
     A = ai.gen_spec.treesitter({ a = "@assignment.outer", i = "@assignment.inner" }), -- assignment
