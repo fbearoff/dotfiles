@@ -1,13 +1,12 @@
 # dirs
 alias dot="cd $HOME/.dotfiles"
 alias dl="cd $HOME/downloads"
-alias bk="cd $OLDPWD"
 
 # configs
-alias nvimrc="vim $HOME/.config/nvim/init.lua"
-alias zshrc="vim $HOME/.zshrc"
-alias aliases="vim $HOME/.config/zsh/oh-my-zsh/custom/aliases.zsh"
-alias funcs="vim $HOME/.config/zsh/oh-my-zsh/custom/functions.zsh"
+alias nvimrc="nvim $HOME/.config/nvim/init.lua"
+alias zshrc="nvim $HOME/.zshrc"
+alias aliases="nvim $HOME/.config/zsh/oh-my-zsh/custom/aliases.zsh"
+alias funcs="nvim $HOME/.config/zsh/oh-my-zsh/custom/functions.zsh"
 
 # Colorize grep output (good for log files)
 alias grep="grep --color=auto"
@@ -65,10 +64,10 @@ alias lg="lazygit"
 alias myip='curl http://ipecho.net/plain; echo'
 
 # get weather
-alias weather="curl http://wttr.in/philadelphia\?u"O
+alias weather="curl http://wttr.in/philadelphia\?u"
 
 # file associations
-alias -s {txt,conf,cfg}=vim
+alias -s {txt,conf,cfg}=nvim
 alias -s {gif,png,jpg,tif}=viu
 alias -s pdf=zathura
 alias -s md=glow
